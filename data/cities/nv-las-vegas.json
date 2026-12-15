@@ -1,0 +1,88 @@
+{
+  "city": "Las Vegas",
+  "state": "NV",
+  "stateName": "Nevada",
+  "citySlug": "las-vegas",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Baby gear rental in Las Vegas: companies that deliver cribs, car seats and strollers to Strip hotels, vacation rentals and Harry Reid airport, with fees and minimums.",
+  "intro": "Most Las Vegas hotels offer only portable cribs or pack 'n plays, so families often rent a full-size crib, car seats and a stroller. Both companies below deliver to hotels, and both list airport delivery fees.",
+  "listings": [
+    {
+      "name": "Las Vegas Baby Equipment Rentals",
+      "website": "https://lasvegasbabyequipmentrentals.com/",
+      "locationNote": "Delivery service across Las Vegas, including the airport and the Rent-A-Car Center (no storefront address published)",
+      "phone": "(702) 343-7933",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, car seats, strollers, pack-n-plays, high chairs and toys, plus a personal concierge shopping service"
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery and pick-up 7 days a week. +$15 outside 8am–7pm and +$15 for same-day orders; no delivery or pickup before 6:00 am or after 9:00 pm (as listed December 15, 2026)"
+        },
+        {
+          "label": "Minimum",
+          "value": "2-day minimum on all items; rental days are counted daily, not nightly"
+        },
+        {
+          "label": "Email",
+          "value": "lasvegasbabyequipmentrentals@gmail.com"
+        }
+      ],
+      "notes": "Its FAQ says most hotels do not carry full-size cribs, only portable cribs or pack 'n plays.",
+      "sources": [
+        {
+          "label": "Las Vegas Baby Equipment Rentals home page",
+          "url": "https://lasvegasbabyequipmentrentals.com/"
+        },
+        {
+          "label": "Las Vegas Baby Equipment Rentals FAQs",
+          "url": "https://lasvegasbabyequipmentrentals.com/faqs/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Traveling Baby Company — Las Vegas",
+      "website": "https://www.travelingbaby.com/las-vegas-nevada",
+      "locationNote": "Delivers to accommodations in Las Vegas; self-pickup location near Camden Heights Ct, ZIP 89123",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, play pens, pack-n-plays, toddler beds, car seats, strollers and more; larger items delivered and set up"
+        },
+        {
+          "label": "Delivery",
+          "value": "Average delivery about $25 round trip; Harry Reid International Airport about $35 round trip (as listed December 15, 2026)"
+        },
+        {
+          "label": "Minimum",
+          "value": "Average minimum order about $45"
+        }
+      ],
+      "notes": "Says it has been in business since 2004.",
+      "sources": [
+        {
+          "label": "Traveling Baby Company Las Vegas page",
+          "url": "https://www.travelingbaby.com/las-vegas-nevada"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Landing early or late? Las Vegas Baby Equipment Rentals charges +$15 outside 8am–7pm and does not deliver before 6:00 am or after 9:00 pm (December 15, 2026).",
+    "Airport hand-off: Traveling Baby Company lists about $35 round trip for Harry Reid International, and Las Vegas Baby Equipment Rentals delivers to the airport and the Rent-A-Car Center."
+  ],
+  "faqs": [
+    {
+      "q": "Do Las Vegas hotels have cribs?",
+      "a": "Often only portable cribs or pack 'n plays. Las Vegas Baby Equipment Rentals' FAQ says most hotels do not carry full-size cribs. Ask your hotel, or rent one delivered."
+    },
+    {
+      "q": "Can I get a car seat delivered to the Las Vegas airport?",
+      "a": "Yes. Las Vegas Baby Equipment Rentals delivers to the airport and the Rent-A-Car Center, and Traveling Baby Company lists about $35 round trip for airport delivery (December 15, 2026)."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "city": "Orlando",
+  "state": "FL",
+  "stateName": "Florida",
+  "citySlug": "orlando",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Baby gear rental in Orlando: local companies that deliver cribs, car seats and strollers to Disney, Universal and vacation homes, with minimums, delivery fees and contacts.",
+  "intro": "Orlando has many baby-gear rental companies because of Disney and Universal. These four publish their delivery area, minimums or prices on their own pages. Several deliver free over $50, and some will meet you near MCO.",
+  "listings": [
+    {
+      "name": "Orlando Baby Rental",
+      "website": "https://www.orlandobabyrental.com/",
+      "locationNote": "Delivery service to Disney resorts, hotels and vacation rentals in the Orlando area (no storefront address published)",
+      "phone": "321-948-6762 (text or call)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers, cribs, car seats and more"
+        },
+        {
+          "label": "Delivery",
+          "value": "Free delivery on orders of $50+; a fee may apply depending on distance or tolls. Same-day delivery is often possible if you text in the morning (as listed December 15, 2026)"
+        },
+        {
+          "label": "Payment",
+          "value": "Cash, Venmo, Zelle or PayPal at delivery"
+        },
+        {
+          "label": "Email",
+          "value": "orlandobabyrental@gmail.com"
+        }
+      ],
+      "notes": "Says it has served Orlando families since 2012.",
+      "sources": [
+        {
+          "label": "Orlando Baby Rental home page",
+          "url": "https://www.orlandobabyrental.com/"
+        },
+        {
+          "label": "Orlando Baby Rental FAQs",
+          "url": "https://www.orlandobabyrental.com/faqs"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Tiny Tots Orlando Rentals",
+      "website": "https://tinytotsorlando.com/",
+      "locationNote": "Orlando, FL. Delivers to Walt Disney World, Universal, Kissimmee, Davenport and the MCO area (no storefront address published)",
+      "phone": "+1 (689) 407-5956 (call or text)",
+      "hours": "Mon–Sun 7:00 AM–11:00 PM",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Theme-park-approved single and double strollers, wagons, infant/convertible/booster car seats, cribs and pack 'n plays"
+        },
+        {
+          "label": "Delivery",
+          "value": "Free resort and vacation-home delivery on orders of $50+ (as listed December 15, 2026)"
+        },
+        {
+          "label": "Email",
+          "value": "info@tinytotsorlando.com"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tiny Tots Orlando home page",
+          "url": "https://tinytotsorlando.com/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Magic Baby Rentals",
+      "website": "https://magicbabyrentals.com/",
+      "locationNote": "Orlando and Disney areas. Free self pick-up from a location between MCO airport and Disney (details on booking)",
+      "phone": "321-384-7575",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Full-size cribs, strollers, car seats, feeding, bathing and baby-proofing items"
+        },
+        {
+          "label": "Minimum",
+          "value": "3-day minimum rental charge on all items (as listed December 15, 2026)"
+        }
+      ],
+      "notes": "The company notes that Disney resorts require meeting the guest in person for stroller orders, while many hotels will hold gear at the bell desk.",
+      "sources": [
+        {
+          "label": "Magic Baby Rentals home page",
+          "url": "https://magicbabyrentals.com/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Apple Scooter — stroller and crib rental",
+      "website": "https://applescooter.com/stroller-rental-orlando/",
+      "address": {
+        "street": "14990 Kissimmee Vineland Rd, Unit 138",
+        "locality": "Orlando",
+        "region": "FL",
+        "postalCode": "32821"
+      },
+      "phone": "(321) 726-6837",
+      "hours": "Phone line 8 AM–7 PM daily (call ahead before visiting the showroom)",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "City Mini single stroller $69.95, double $89.95 (2-day rate); pack and play crib $64.95, with bassinet $69.95 (as listed December 15, 2026)"
+        },
+        {
+          "label": "Delivery",
+          "value": "Hotel delivery"
+        },
+        {
+          "label": "Cancellation",
+          "value": "Free cancellation 72+ hours ahead; $40 per item inside 72 hours; same-day cancellation or no-show is charged the 2-day minimum"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Apple Scooter stroller rental Orlando page",
+          "url": "https://applescooter.com/stroller-rental-orlando/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Disney resort deliveries: one company notes Disney resorts require the guest to meet the driver in person for stroller orders, so plan your arrival time.",
+    "Minimums differ: Apple Scooter quotes 2-day rates, and Magic Baby Rentals has a 3-day minimum.",
+    "Book early for holiday weeks and spring break, when double strollers and cribs sell out."
+  ],
+  "faqs": [
+    {
+      "q": "Can I rent a crib in Orlando and have it delivered to my hotel?",
+      "a": "Yes. Orlando Baby Rental, Tiny Tots Orlando and Apple Scooter all list hotel or resort delivery. Orlando Baby Rental and Tiny Tots list free delivery on orders of $50 or more (December 15, 2026)."
+    },
+    {
+      "q": "How much is a stroller rental in Orlando?",
+      "a": "Apple Scooter lists a City Mini single stroller at $69.95 and a double at $89.95 for a 2-day rate (December 15, 2026). Other companies quote on their booking pages."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+---
+layout: base.njk
+permalink: /guides/renting-baby-gear-when-you-travel/
+eleventyComputed:
+  title: "Renting baby gear when you travel: cribs, car seats and strollers · {{ site.name }}"
+  description: "How baby gear rental works for trips: local rental companies vs. rental-car seats and hotel cribs, delivery and minimums, and questions to ask before you book."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "Renting baby gear when you travel: cribs, car seats and strollers"
+    datePublished: "2026-12-15"
+    dateModified: "2026-12-15"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: Rental guide
+      url: /guides/renting-baby-gear-when-you-travel/
+---
+<article class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>Renting baby gear when you travel: cribs, car seats and strollers</h1>
+  <p class="lede">What to rent, who to rent from, and what to ask before you book.</p>
+
+  <h2>1. What people usually rent</h2>
+  <p>The bulky items: full-size cribs or pack 'n plays, car seats and boosters, single or double strollers, high chairs and wagons. Small items like bath seats and monitors are often available too. Most families bring their own car seat for the flight if the child has a seat, and rent the rest.</p>
+
+  <h2>2. Local rental company or marketplace</h2>
+  <p>Local companies own their gear and deliver it to your hotel, vacation home or sometimes the airport. Marketplaces such as BabyQuip connect you with an independent local provider in many cities. Both usually have a minimum rental, often 2 to 3 days, plus a delivery fee or a free-delivery threshold.</p>
+
+  <h2>3. Rental-car seats and hotel cribs</h2>
+  <p>Rental-car counters rent car seats for a daily fee, but you usually can't choose the model and stock varies. Hotel "cribs" are often portable cribs or pack 'n plays, and supply is limited. One Las Vegas rental company's FAQ says most hotels do not carry full-size cribs. Ask the hotel what it has before relying on it.</p>
+
+  <h2>Questions to ask before you book</h2>
+  <ul>
+    <li>Is delivery included, and is there a fee for early-morning, late-night or same-day drop-off?</li>
+    <li>Will they meet you at the airport or rental-car center, or only at your lodging? Some resorts require you to meet the driver in person.</li>
+    <li>What is the minimum rental, and how are days counted?</li>
+    <li>For car seats: ask for the model, its manufacture or expiration date, and whether they install it. Follow the manufacturer's manual and your destination's car-seat law.</li>
+    <li>What is the cancellation policy?</li>
+  </ul>
+
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+
+  {% include "partials/affiliate.njk" %}
+</article>
