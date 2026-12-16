@@ -1,0 +1,291 @@
+{
+  "city": "San Diego",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "san-diego",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Baby gear rental in San Diego: local companies that deliver cribs, car seats and strollers to hotels, vacation rentals and SAN airport, plus stroller rentals at the Zoo, Safari Park, SeaWorld and LEGOLAND.",
+  "intro": "San Diego families can skip packing the big gear. Four local companies publish their delivery area, minimums or prices, and two of them offer free self-pickup next to the airport Rental Car Center. If you only need a stroller for the day, the Zoo, Safari Park, SeaWorld and LEGOLAND all rent them on site.",
+  "listings": [
+    {
+      "name": "Toddler's Travels",
+      "website": "https://toddlerstravels.com/",
+      "locationNote": "Delivers to most of San Diego County (Carlsbad to Chula Vista, Coronado, La Jolla, the beaches and inland cities); free self-pickup at its warehouse, 3705 Pacific Highway, across the road from the airport Rental Car Center",
+      "phone": "619-688-9655",
+      "hours": "Mon–Sun 8:30 am–4:30 pm, excluding some holidays",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Full-size cribs, pack 'n plays, car seats, single and double strollers, travel systems, high chairs, toys, beach gear and packages"
+        },
+        {
+          "label": "Delivery",
+          "value": "Zone 1 ZIP codes: $50 minimum order plus $25 each way; zone 2: $75 minimum plus $35 each way. Delivery to the airport or car rental agencies is offered. Same-day orders filled if possible (as listed December 15, 2026)"
+        },
+        {
+          "label": "Price",
+          "value": "Pack 'n play $7/day or $42/week; linens $3/day (as listed December 15, 2026)"
+        },
+        {
+          "label": "Minimum",
+          "value": "3-day minimum fee; 6–7 day rentals are charged the weekly rate"
+        }
+      ],
+      "notes": "Says it was established in 2007. No charge for the end date if gear is ready for pickup by 10 am.",
+      "sources": [
+        {
+          "label": "Toddler's Travels home page",
+          "url": "https://toddlerstravels.com/"
+        },
+        {
+          "label": "Toddler's Travels pack 'n play rental page",
+          "url": "https://toddlerstravels.com/packnplaybundle.html"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Baby's Away San Diego",
+      "website": "https://babysaway.com/locations/San-Diego",
+      "locationNote": "Delivers baby and beach gear in and around San Diego and picks it up after you leave (no storefront address published)",
+      "phone": "(858) 735-7436 (toll-free (888) 296-6839)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, pack-n-plays, SlumberPods, car seats, strollers including BOB joggers, high chairs, toys and beach gear"
+        },
+        {
+          "label": "Price",
+          "value": "Full-size wooden crib $15/day or $90/week; pack-n-play $8/day or $48/week; infant or convertible car seat $9/day or $54/week; full-size stroller $7/day or $42/week (as listed December 15, 2026)"
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery fee is quoted by the local operator with your total after you reserve; 24 hours' notice preferred, call for sooner"
+        },
+        {
+          "label": "Minimum",
+          "value": "No minimum rental amount"
+        },
+        {
+          "label": "Email",
+          "value": "sandiego@babysaway.com"
+        }
+      ],
+      "notes": "Closed Christmas Day and New Year's Day, per its location page.",
+      "sources": [
+        {
+          "label": "Baby's Away San Diego location page",
+          "url": "https://babysaway.com/locations/San-Diego"
+        },
+        {
+          "label": "Baby's Away San Diego reservations and prices",
+          "url": "https://babysaway.com/reservations/San_Diego"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Destination Baby Co.",
+      "website": "https://www.destinationbabyco.com/",
+      "locationNote": "Delivers and sets up anywhere in San Diego County; three free self-pickup spots (about 5 minutes from the airport car rental center, near Mission/Pacific Beach, and in Solana Beach)",
+      "phone": "858-869-1092",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, high chairs, car seats, strollers, wagons, bouncers, sound machines, play mats, toys and beach gear"
+        },
+        {
+          "label": "Minimum",
+          "value": "3-day minimum for gear rentals"
+        },
+        {
+          "label": "Delivery",
+          "value": "Same-day orders possible by call or text, with a $25 same-day fee (as listed December 15, 2026)"
+        },
+        {
+          "label": "Cancellation",
+          "value": "Full refund minus $20 more than 10 days before delivery; non-refundable within 10 days, unless you add Flexible Cancellation ($3 per rental day)"
+        }
+      ],
+      "notes": "Family-owned. Also offers baby-gear cleaning and sitter services.",
+      "sources": [
+        {
+          "label": "Destination Baby Co. home page",
+          "url": "https://www.destinationbabyco.com/"
+        },
+        {
+          "label": "Destination Baby Co. gear rentals and FAQ",
+          "url": "https://www.destinationbabyco.com/gear-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Traveling Baby Company — San Diego",
+      "website": "https://www.travelingbaby.com/san-diego-california",
+      "locationNote": "Delivers to homes, vacation rentals, hotels and San Diego International Airport; self-pickup at 3705 Pacific Highway, Suite A, 92110 (next to the airport), with a door code texted the day before",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, pack 'n plays, car seats, single and double strollers, high chairs, booster seats and toys"
+        },
+        {
+          "label": "Delivery",
+          "value": "Average delivery about $45 including pickup; San Diego International Airport meet-up $35 including pickup, 9 am–3 pm daily, no full-size cribs at the airport (as listed December 15, 2026)"
+        },
+        {
+          "label": "Minimum",
+          "value": "Average minimum order about $50"
+        }
+      ],
+      "notes": "Says it has served traveling families since 2004. Customer service line Monday–Saturday, 10 am–6 pm Pacific.",
+      "sources": [
+        {
+          "label": "Traveling Baby Company San Diego delivery and fees",
+          "url": "https://www.travelingbaby.com/san-diego-california-baby-equipment-rental-gear-supply-furniture"
+        },
+        {
+          "label": "Traveling Baby Company San Diego city page",
+          "url": "https://www.travelingbaby.com/cities/san-diego-california"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Beach Baby Rentals — San Diego",
+      "website": "https://beachbabyrentalslbi.com/",
+      "locationNote": "Delivers to vacation rentals in San Diego; the San Diego location operates from February 1 through the fall season",
+      "phone": "609-467-4881 (text)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Full-size cribs with organic mattresses, smart bassinets, wagons, water tables and other essentials"
+        },
+        {
+          "label": "Delivery",
+          "value": "Flat delivery-and-collection fee added at checkout, varies by location; no setup service"
+        },
+        {
+          "label": "Minimum",
+          "value": "Cribs and some other equipment may have a minimum reservation"
+        }
+      ],
+      "notes": "Seasonal: not delivering in San Diego before February 1. Also operates on Long Beach Island, New Jersey.",
+      "sources": [
+        {
+          "label": "Beach Baby Rentals home page",
+          "url": "https://beachbabyrentalslbi.com/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "San Diego Zoo — in-park stroller rental",
+      "website": "https://zoo.sandiegozoo.org/visit/guest-services",
+      "locationNote": "Near the Zoo entrance in Balboa Park; first come, first served",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers for the day"
+        },
+        {
+          "label": "Price",
+          "value": "Single $16, double $20 (as listed December 15, 2026); price and availability subject to change"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Diego Zoo guest services",
+          "url": "https://zoo.sandiegozoo.org/visit/guest-services"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "San Diego Zoo Safari Park — in-park stroller rental",
+      "website": "https://sdzsafaripark.org/guest-services",
+      "locationNote": "Near the Safari Park entrance in Escondido; first come, first served",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers for the day"
+        },
+        {
+          "label": "Price",
+          "value": "Single $16, double $20 (as listed December 15, 2026); price and availability subject to change"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Safari Park guest services",
+          "url": "https://sdzsafaripark.org/guest-services"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "SeaWorld San Diego — stroller rental",
+      "website": "https://seaworld.com/san-diego/upgrades/parking-and-rentals/",
+      "locationNote": "Reserve online for your visit date and time; picked up in the park (park admission required)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers with a retractable sun shade and safety straps, for the day and time of your reservation"
+        },
+        {
+          "label": "Price",
+          "value": "One stroller $40.00 each in the booking widget; the page header says prices start at $42.00 (as listed December 15, 2026)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SeaWorld San Diego parking, strollers and rentals",
+          "url": "https://seaworld.com/san-diego/upgrades/parking-and-rentals/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "LEGOLAND California — stroller rental",
+      "website": "https://www.legoland.com/california/things-to-do/theme-park/shopping-and-services/",
+      "locationNote": "In The Beginning at Minifigure Market inside the park, Carlsbad; first come, first served",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers (also wheelchairs and ECVs)"
+        },
+        {
+          "label": "Price",
+          "value": "Strollers $20 to $25 (as listed December 15, 2026)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LEGOLAND California shopping and services",
+          "url": "https://www.legoland.com/california/things-to-do/theme-park/shopping-and-services/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Picking up near the airport skips the delivery fee: Toddler's Travels and Traveling Baby Company list self-pickup at 3705 Pacific Highway, and Destination Baby Co. lists a free pickup spot about 5 minutes from the car rental center.",
+    "Minimums differ: Toddler's Travels charges a 3-day minimum and Destination Baby Co. has a 3-day minimum, while Baby's Away San Diego lists no minimum rental amount.",
+    "Holidays: Baby's Away San Diego lists itself closed on Christmas Day and New Year's Day, so schedule deliveries around them.",
+    "Day trips only: the San Diego Zoo and Safari Park rent single strollers for $16 and doubles for $20, first come, first served (as listed December 15, 2026)."
+  ],
+  "faqs": [
+    {
+      "q": "Can I rent a crib in San Diego and have it delivered to my hotel or Airbnb?",
+      "a": "Yes. Toddler's Travels, Baby's Away San Diego, Destination Baby Co. and Traveling Baby Company all list delivery to hotels or vacation rentals. Baby's Away lists a full-size wooden crib at $15 a day or $90 a week (December 15, 2026)."
+    },
+    {
+      "q": "Can I get a car seat at San Diego airport?",
+      "a": "Traveling Baby Company lists an airport meet-up at San Diego International for $35 including pickup, 9 am to 3 pm daily. Toddler's Travels also offers delivery to the airport or car rental agencies (December 15, 2026)."
+    },
+    {
+      "q": "How much is a stroller rental at the San Diego Zoo?",
+      "a": "The San Diego Zoo's guest services page lists a single stroller at $16 and a double at $20, rented first come, first served near the entrance (December 15, 2026)."
+    }
+  ]
+}
