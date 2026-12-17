@@ -1,0 +1,253 @@
+{
+  "city": "Anaheim",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "anaheim",
+  "lastUpdated": "2026-12-16",
+  "metaDescription": "Baby gear and stroller rental in Anaheim near Disneyland: local companies that deliver strollers, cribs and car seats to Disneyland and Good Neighbor hotels, plus in-park stroller rental at Disneyland and Knott's.",
+  "intro": "Most Disneyland-area rental companies focus on strollers that meet the park's size rules, and several also rent cribs, pack 'n plays and car seats. Five local companies publish their delivery area, fees or minimums, and many deliver free to nearby hotels. For a single park day, Disneyland and Knott's Berry Farm rent strollers on site.",
+  "listings": [
+    {
+      "name": "City Stroller Rentals",
+      "website": "https://citystrollerrentals.com/",
+      "locationNote": "Delivers to Disneyland Resort hotels and participating Good Neighbor hotels in Anaheim (ZIP 92802 base; no storefront address published). Hotels that won't hold rentals need a scheduled Meet & Greet",
+      "phone": "657-477-8921",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers (Guava Family, Baby Jogger City Mini GT2), double travel system adapters, Guava Lotus travel cribs (add-on to a stroller reservation), high chairs and feeding seats, baby bathtubs and stroller accessories"
+        },
+        {
+          "label": "Price",
+          "value": "Strollers from $18 (Guava Roam), $23 (City Mini GT2 Double) and $25 (Guava Family Double); Guava Lotus travel crib from $20 as a stroller add-on (starting prices, as listed December 16, 2026)"
+        },
+        {
+          "label": "Delivery",
+          "value": "Free delivery and pick-up to Disneyland and Good Neighbor hotels in its delivery area; outside the area, delivery may be possible for a minimum one-time $15 fee (more than 5 miles from Disney: check the delivery fee schedule)"
+        },
+        {
+          "label": "Email",
+          "value": "reservations@citystrollerrentals.com"
+        }
+      ],
+      "notes": "Says it has served Disneyland-area families since 2010.",
+      "sources": [
+        {
+          "label": "City Stroller Rentals home page",
+          "url": "https://citystrollerrentals.com/"
+        },
+        {
+          "label": "City Stroller Rentals about page",
+          "url": "https://citystrollerrentals.com/about"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Traveling Baby Company — Anaheim/Disneyland",
+      "website": "https://www.travelingbaby.com/anaheim-california/",
+      "locationNote": "Delivers to hotels, vacation rentals and homes in Anaheim and surrounding areas, to the airport, or self-pickup; car seats can also be delivered to rental cars at LAX",
+      "hours": "Phone support Monday–Saturday, 10 am–6 pm Pacific",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers and joggers, Doona car seat strollers, full-size and portable cribs, pack 'n plays, car seats, high chairs, toys, safety gear, beach gear and bundles"
+        },
+        {
+          "label": "Price",
+          "value": "BOB single jogger $15/day or $75/week; BOB Duallie double $20/day or $95/week; full-size crib $20/day or $120/week; pack 'n play $7/day or $42/week (as listed December 16, 2026)"
+        },
+        {
+          "label": "Delivery",
+          "value": "Average delivery about $25 round trip"
+        },
+        {
+          "label": "Minimum",
+          "value": "Average minimum order about $45"
+        }
+      ],
+      "notes": "Says all its strollers meet Disneyland's stroller size rules.",
+      "sources": [
+        {
+          "label": "Traveling Baby Company Anaheim page",
+          "url": "https://www.travelingbaby.com/anaheim-california/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Pixie Dust Baby Gear Rentals",
+      "website": "https://pixiedustgear.com/",
+      "locationNote": "Based in Anaheim; delivers to hotels, Airbnbs and airports (no storefront address published)",
+      "hours": "Phone Monday–Friday, 6 am–8 pm for quotes and general inquiries",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers, cribs and sleep gear, and feeding gear; by the day, week or month"
+        },
+        {
+          "label": "Delivery",
+          "value": "Free delivery in the Disneyland area; $35 to Orange County beaches and airports; $40 to the Inland Empire (as listed December 16, 2026)"
+        },
+        {
+          "label": "Price",
+          "value": "Two-day stroller rentals cost $2 more than one day on every stroller (as listed December 16, 2026)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pixie Dust Baby Gear Rentals home page",
+          "url": "https://pixiedustgear.com/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "OC Baby Gear Rentals",
+      "website": "https://ocbabygearrentals.com/",
+      "locationNote": "Hotel-guest delivery only, within a 3-mile radius of Disneyland; no store pickup and no delivery to the parks themselves",
+      "phone": "714-548-5083 (text)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Disneyland-approved strollers, full-size cribs, bassinets, pack 'n plays and 3-in-1 car seats"
+        },
+        {
+          "label": "Delivery",
+          "value": "Free delivery to your hotel; most hotels hold the rental at the front desk"
+        },
+        {
+          "label": "Minimum",
+          "value": "2-day minimum at hotels that require a lobby meet-up (Disneyland Hotel, Grand Californian, Pixar Place and several others named in its FAQ); no minimum at most other Anaheim hotels"
+        }
+      ],
+      "notes": "An active hotel reservation is required. Charged at booking.",
+      "sources": [
+        {
+          "label": "OC Baby Gear Rentals home page",
+          "url": "https://ocbabygearrentals.com/"
+        },
+        {
+          "label": "OC Baby Gear Rentals FAQ",
+          "url": "https://ocbabygearrentals.com/pages/faq"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Magic Stroller Rentals Anaheim",
+      "website": "https://magicstrollerrentalsanaheim.com/",
+      "locationNote": "Free delivery up to 15 miles from Disneyland Park; delivers across Orange County (Anaheim, Irvine, Huntington Beach, Newport Beach and more), plus a self-pickup option",
+      "phone": "714-702-5313 (call or text)",
+      "hours": "Mon–Sun 6 am–10 pm",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single, double, tandem and big-kid strollers, adaptive special-needs strollers, full-size cribs with mattress and sheet, wheelchairs and mobility scooters"
+        },
+        {
+          "label": "Minimum",
+          "value": "Delivered rentals have a 2-day minimum; one-day rentals are self-pickup"
+        },
+        {
+          "label": "Delivery",
+          "value": "Free within 15 miles of Disneyland Park; same-day bookings accepted if you text first to confirm availability"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Magic Stroller Rentals home page",
+          "url": "https://magicstrollerrentalsanaheim.com/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "ScooterBug — Disneyland Resort hotel stroller delivery",
+      "website": "https://www.scooterbug.com/anaheim/",
+      "locationNote": "Delivers strollers, ECVs and wheelchairs, including length-of-stay rentals, to guests at the three Disneyland Resort hotels",
+      "phone": "(800) 726-8284",
+      "facts": [
+        {
+          "label": "Status",
+          "value": "Named by Disneyland as its featured provider for Disneyland Resort hotel guests"
+        },
+        {
+          "label": "Booking",
+          "value": "Pre-order online or by phone"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Disneyland stroller rental page",
+          "url": "https://disneyland.disney.go.com/guest-services/stroller-rental/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Disneyland Resort — in-park stroller rental",
+      "website": "https://disneyland.disney.go.com/guest-services/stroller-rental/",
+      "locationNote": "Outside the theme parks, just east of the Disneyland Park Main Entrance",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$18 per day for a single stroller, $36 per day for a double (as listed December 16, 2026)"
+        },
+        {
+          "label": "Use",
+          "value": "Can be used in both Disneyland Park and Disney California Adventure Park"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Disneyland stroller rental page",
+          "url": "https://disneyland.disney.go.com/guest-services/stroller-rental/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Knott's Berry Farm — stroller rental",
+      "website": "https://www.sixflags.com/knotts/rentals",
+      "locationNote": "Inside Knott's Berry Farm, Buena Park; rentals can be bought on the park's rentals page",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Single stroller $17, double stroller $22; taxes may apply (as listed December 16, 2026)"
+        },
+        {
+          "label": "Use",
+          "value": "Not allowed in the California Marketplace shops and restaurants, picnic areas, the hotel or Soak City Waterpark"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knott's Berry Farm rentals page",
+          "url": "https://www.sixflags.com/knotts/rentals"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    }
+  ],
+  "tips": [
+    "Disneyland Resort hotels often won't hold a rental at the front desk. OC Baby Gear Rentals and City Stroller Rentals say those hotels need an in-person Meet & Greet, and OC Baby Gear sets a 2-day minimum there.",
+    "Free delivery zones differ: OC Baby Gear delivers within 3 miles of Disneyland, City Stroller covers its listed Anaheim hotels, and Magic Stroller Rentals delivers free up to 15 miles from the park.",
+    "One park day only: Disneyland rents single strollers for $18 and doubles for $36 a day, outside the parks just east of the Disneyland Park Main Entrance (as listed December 16, 2026).",
+    "Need a crib too? Traveling Baby Company lists a full-size crib at $20 a day or $120 a week, and Magic Stroller Rentals rents full-size cribs with mattress and sheet."
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to rent a stroller at Disneyland?",
+      "a": "Disneyland's stroller rental page lists $18 per day for a single stroller and $36 per day for a double. Rentals are just east of the Disneyland Park Main Entrance and can be used in both parks (December 16, 2026)."
+    },
+    {
+      "q": "Can a stroller be delivered to my Disneyland hotel?",
+      "a": "Yes. City Stroller Rentals, OC Baby Gear Rentals, Pixie Dust Baby Gear Rentals and Magic Stroller Rentals list free delivery to hotels near Disneyland. Disneyland names ScooterBug as its featured provider for guests of the three Disneyland Resort hotels."
+    },
+    {
+      "q": "Can I rent a crib in Anaheim?",
+      "a": "Yes. Traveling Baby Company lists a full-size crib at $20 a day or $120 a week and a pack 'n play at $7 a day (December 16, 2026). OC Baby Gear Rentals, Magic Stroller Rentals and City Stroller Rentals also rent cribs or travel cribs."
+    }
+  ]
+}
