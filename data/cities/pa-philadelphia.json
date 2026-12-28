@@ -1,0 +1,241 @@
+{
+  "city": "Philadelphia",
+  "state": "PA",
+  "stateName": "Pennsylvania",
+  "citySlug": "philadelphia",
+  "lastUpdated": "2026-12-27",
+  "metaDescription": "Baby gear rental in Philadelphia, PA: companies that deliver cribs, strollers and car seats, plus stroller rentals at the Philadelphia Zoo, Longwood Gardens, Sesame Place and Adventure Aquarium.",
+  "intro": "Families visiting Philadelphia can rent cribs, strollers, car seats and other baby gear from companies that deliver locally or offer pickup points. Below are four rental services serving Philadelphia, followed by stroller rentals at four nearby attractions in Pennsylvania and Camden, New Jersey. Checked on December 27, 2026.",
+  "listings": [
+    {
+      "name": "Traveling Baby Company — Philadelphia",
+      "website": "https://www.travelingbaby.com/cities/philadelphia-pennsylvania",
+      "locationNote": "Delivery only in Philadelphia and nearby Pennsylvania areas",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Full-size cribs, Pack ’n Plays, infant and convertible car seats, single, double and travel strollers, high chairs, boosters, toys and bouncers"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Philadelphia and surrounding neighborhoods in Pennsylvania; enter an address at checkout to confirm availability"
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery minimum $80; average $30 round trip. Final pricing is shown at checkout based on address and time window (as listed on 2026-12-27)."
+        },
+        {
+          "label": "Airports",
+          "value": "Can meet customers at Philadelphia International Airport (PHL); add flight details at checkout"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Traveling Baby Company — Philadelphia official page",
+          "url": "https://www.travelingbaby.com/cities/philadelphia-pennsylvania"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Baby's Away — Philadelphia",
+      "website": "https://babysaway.com/locations/philadelphia",
+      "locationNote": "Delivers to Philadelphia and surrounding areas, including Airbnb and VRBO rentals",
+      "phone": "(609) 742-9335",
+      "hours": "Daily deliveries 9:00 a.m. to 8:00 p.m.",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, high chairs, strollers, car seats and other baby equipment"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Philadelphia and surrounding area. Does not deliver directly to Philadelphia airport."
+        },
+        {
+          "label": "Minimum",
+          "value": "$40 minimum order (as listed on 2026-12-27)"
+        },
+        {
+          "label": "Delivery",
+          "value": "The local operator confirms availability and a total price including equipment, delivery and sales tax. The page asks for at least 48 hours’ notice in one place and 24 hours’ notice in another; contact the operator for shorter notice."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Baby's Away — Philadelphia official page",
+          "url": "https://babysaway.com/locations/philadelphia"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Cloud of Goods — Philadelphia",
+      "website": "https://www.cloudofgoods.com/philadelphia-pa/stroller-rentals",
+      "locationNote": "Local rental partners deliver to hotels, vacation rentals and other locations in Philadelphia",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Standard, double and jogging strollers, stroller bundles, cribs and other baby gear"
+        },
+        {
+          "label": "Price",
+          "value": "Examples for a 3-day rental: double stroller $30.00/day; double jogger stroller $35.00/day; standard baby stroller $28.33/day. Pricing depends on duration and delivery location; platform fee not included (as listed on 2026-12-27)."
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery cost depends on the distance between the local partner’s hub and the drop-off destination; the fee is shown at checkout."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cloud of Goods — Philadelphia official page",
+          "url": "https://www.cloudofgoods.com/philadelphia-pa/stroller-rentals"
+        },
+        {
+          "label": "Cloud of Goods FAQ",
+          "url": "https://www.cloudofgoods.com/faq"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Baby Gear Group — Philadelphia",
+      "website": "https://www.babygeargroupphilly.com/gear-philadelphia",
+      "locationNote": "Philadelphia gear library with delivery and pickup points in Center City and Ardmore",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Bassinets, strollers, wagons, playards, travel cribs, baby carriers and travel gear"
+        },
+        {
+          "label": "Price",
+          "value": "Membership plans start at $49 per month. Individual travel gear examples for a reservation under 14 days: Slumberpod 3.0 $24 plus tax and a $20 refundable deposit; Joolz Aer+ $49 plus tax and an $80 refundable deposit (as listed on 2026-12-27)."
+        },
+        {
+          "label": "Delivery area",
+          "value": "Within 8 miles of The Franklin Institute in Center City. Customers farther away may still get delivery for an additional charge."
+        },
+        {
+          "label": "Pickup",
+          "value": "Center City near the Franklin Institute, or Main Line at Mi Casita, 116 Cricket Ave, Ardmore, PA 19003"
+        },
+        {
+          "label": "Booking",
+          "value": "Online reservations are for bookings at least 2 weeks in advance; email the company for sooner needs."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Baby Gear Group — Philadelphia official page",
+          "url": "https://www.babygeargroupphilly.com/gear-philadelphia"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Philadelphia Zoo — in-park stroller rental",
+      "website": "https://www.philadelphiazoo.org/amenities/",
+      "locationNote": "Philadelphia Zoo Main Entrance",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers"
+        },
+        {
+          "label": "Price",
+          "value": "Single stroller $10; double stroller $12 (as listed on 2026-12-27)"
+        },
+        {
+          "label": "Availability",
+          "value": "Available while supplies last. Some buildings and exhibit areas are not stroller accessible."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Philadelphia Zoo — in-park stroller rental official page",
+          "url": "https://www.philadelphiazoo.org/amenities/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Longwood Gardens — stroller rental",
+      "website": "https://longwoodgardens.org/visit/accessibility/wheelchair-scooter-stroller-rentals",
+      "locationNote": "Rentals area in the Longwood Gardens Visitor Center, Kennett Square",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single-seat and double-seat strollers"
+        },
+        {
+          "label": "Price",
+          "value": "Single seat $10; double seat $15; free for members (as listed on 2026-12-27)"
+        },
+        {
+          "label": "Availability",
+          "value": "Limited quantities, first-come, first-served, with no reservations. Usable for the duration of the visit. A valid photo ID is required."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Longwood Gardens — stroller rental official page",
+          "url": "https://longwoodgardens.org/visit/accessibility/wheelchair-scooter-stroller-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Sesame Place Philadelphia — stroller rental",
+      "website": "https://sesameplace.com/philadelphia/upgrades/parking/",
+      "locationNote": "Sesame Place Philadelphia",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Large double stroller with seatbelts and canopy, for all-day rental"
+        },
+        {
+          "label": "Price",
+          "value": "Starting at $37.00 (as listed on 2026-12-27). Park admission is required and not included."
+        },
+        {
+          "label": "Cancellation",
+          "value": "Cancellations must be received 24 hours prior to the selected pickup date."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sesame Place Philadelphia — stroller rental official page",
+          "url": "https://sesameplace.com/philadelphia/upgrades/parking/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Adventure Aquarium — stroller rental",
+      "website": "https://www.adventureaquarium.com/plan/faq/",
+      "locationNote": "Adventure Aquarium, Camden, New Jersey",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers"
+        },
+        {
+          "label": "Price",
+          "value": "Single stroller $8.00; double stroller $10.00; fully refundable $10 deposit required (as listed on 2026-12-27)"
+        },
+        {
+          "label": "Availability",
+          "value": "First-come, first-served; cannot be reserved in advance. Cash and all major credit cards accepted."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adventure Aquarium — stroller rental official page",
+          "url": "https://www.adventureaquarium.com/plan/faq/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ]
+}
