@@ -1,0 +1,296 @@
+{
+  "city": "Boston",
+  "state": "MA",
+  "stateName": "Massachusetts",
+  "citySlug": "boston",
+  "lastUpdated": "2026-12-28",
+  "metaDescription": "Baby gear rental in Boston, MA: companies that deliver cribs, strollers and car seats, a Cambridge and Somerville gear library, and on-site stroller rentals at Boston-area zoos and the Museum of Science.",
+  "intro": "Families visiting Boston can rent cribs, strollers, car seats and other baby gear from companies that deliver locally, or pick up gear by appointment in Somerville. Below are six rental services serving Boston and nearby communities, followed by on-site stroller rentals at Franklin Park Zoo, Stone Zoo and the Museum of Science. Checked on December 28, 2026.",
+  "listings": [
+    {
+      "name": "Traveling Baby Company — Boston",
+      "website": "https://www.travelingbaby.com/cities/boston-massachusetts",
+      "locationNote": "Delivery only in Boston and nearby Massachusetts neighborhoods",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, Pack ’n Plays, car seats, strollers, high chairs, toys and more"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Boston and surrounding neighborhoods in Massachusetts; enter an address at checkout to confirm availability and fees"
+        },
+        {
+          "label": "Delivery",
+          "value": "The page lists \"Delivery min $50\" and an average of $35 round trip. Final pricing is shown at checkout based on address and time window (as listed on 2026-12-28)."
+        },
+        {
+          "label": "Airports",
+          "value": "Can meet customers at Logan International Airport; add flight details at checkout"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Traveling Baby Company — Boston official page",
+          "url": "https://www.travelingbaby.com/cities/boston-massachusetts"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Baby's Away — Boston",
+      "website": "https://babysaway.com/locations/boston",
+      "locationNote": "Delivers to hotels, residences and Airbnb rentals in Greater Boston",
+      "phone": "(908) 246-5407 (local); (888) 841-4461 (toll free)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, high chairs, strollers, car seats and other baby equipment"
+        },
+        {
+          "label": "Delivery area",
+          "value": "City of Boston and surrounding areas. Also delivers to Logan Airport and South Station Amtrak."
+        },
+        {
+          "label": "Delivery",
+          "value": "The local operator confirms availability and a total price including equipment rates, delivery and sales tax. The Boston page leaves its minimum amount blank."
+        },
+        {
+          "label": "Booking",
+          "value": "The operator asks for 24 hours’ notice for deliveries; call for shorter notice."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Baby's Away — Boston official page",
+          "url": "https://babysaway.com/locations/boston"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Cloud of Goods — Boston",
+      "website": "https://www.cloudofgoods.com/boston-ma/stroller-rentals",
+      "locationNote": "Local delivery partners deliver to hotels, resorts, vacation homes and attractions in Boston",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Standard, double and jogging strollers, and stroller bundles"
+        },
+        {
+          "label": "Price",
+          "value": "Examples for a 3-day rental: double stroller $30.00/day; double jogger stroller $35.00/day; standard baby stroller $28.33/day; jogging stroller $26.67/day. Pricing depends on duration and delivery location; platform fee not included (as listed on 2026-12-28)."
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery fee is calculated based on the specific delivery location within Boston and is shown at checkout."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cloud of Goods — Boston official page",
+          "url": "https://www.cloudofgoods.com/boston-ma/stroller-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Babies Getaway — Boston",
+      "website": "https://www.babiesgetaway.com/boston",
+      "locationNote": "Delivery and pickup for homes and hotels; no customer pickup",
+      "phone": "844-795-1539",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs and sleep equipment, car seats, single and double strollers, high chairs and play mats"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Boston, Massachusetts; enter a full delivery address and dates to check pricing and availability"
+        },
+        {
+          "label": "Delivery",
+          "value": "Cart and checkout itemize delivery and pickup, cleaning, any same-day or holiday surcharges, discounts and estimated tax. The FAQ says airport delivery is not available at this time."
+        },
+        {
+          "label": "Booking",
+          "value": "Rentals are charged by calendar day, including delivery and pickup dates. Car seat installation is not offered."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Babies Getaway — Boston official page",
+          "url": "https://www.babiesgetaway.com/boston"
+        },
+        {
+          "label": "Babies Getaway rental FAQs",
+          "url": "https://www.babiesgetaway.com/faqs"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Babonbo — Boston",
+      "website": "https://www.babonbo.com/en/places/united-states/massachusetts/boston",
+      "locationNote": "Marketplace connecting renters with local providers that deliver to Boston hotels and vacation rentals",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers, car seats, cribs, bouncers, feeding items and toys; the Boston page showed 15 baby gear items when checked on 2026-12-28"
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery to hotels and vacation rentals in Boston, or free self-pickup (as listed on 2026-12-28). No delivery fee amount is stated on the city page."
+        },
+        {
+          "label": "Airports",
+          "value": "Airport pickup listed for Logan International Airport, Laurence G. Hanscom Field and several other airports"
+        },
+        {
+          "label": "Cancellation",
+          "value": "Accepted orders canceled up to 3 days before the first rental day receive a refund of the rental amount; the Babonbo service fee and insurance fee are non-refundable."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Babonbo — Boston official page",
+          "url": "https://www.babonbo.com/en/places/united-states/massachusetts/boston"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Baby Gear Group — Camberville",
+      "website": "https://www.babygeargroup.com/branch/cambervillema",
+      "locationNote": "Gear library serving Cambridge and Somerville",
+      "phone": "617-651-2470 (text)",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Bassinets, strollers, play yards, travel cribs, baby carriers, high chairs, toys and travel accessories"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Somerville and Cambridge only; this branch does not list Boston in its delivery area"
+        },
+        {
+          "label": "Pickup",
+          "value": "By appointment only: 15 Calvin Street, Unit 2, Somerville, MA"
+        },
+        {
+          "label": "Price",
+          "value": "Company-wide membership plans start at $49 per month for Mini, with a $150 refundable deposit. Contact the company for à la carte pricing (as listed on 2026-12-28)."
+        },
+        {
+          "label": "Minimum",
+          "value": "Branch page says memberships require a two-month minimum. Members get free home delivery under the plan terms."
+        },
+        {
+          "label": "Booking",
+          "value": "Reserve by email or text with the desired items and dates."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Baby Gear Group — Camberville official page",
+          "url": "https://www.babygeargroup.com/branch/cambervillema"
+        },
+        {
+          "label": "Baby Gear Group memberships",
+          "url": "https://www.babygeargroup.com/memberships"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Franklin Park Zoo — in-park stroller rental",
+      "website": "https://www.zoonewengland.org/franklin-park-zoo/hours-info-faq",
+      "locationNote": "Admissions booths at Franklin Park Zoo, Boston",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers"
+        },
+        {
+          "label": "Price",
+          "value": "Single stroller $5; double stroller $7 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Availability",
+          "value": "Limited number, first-come, first-served. Guests are asked to present a current photo ID."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Franklin Park Zoo — in-park stroller rental official page",
+          "url": "https://www.zoonewengland.org/franklin-park-zoo/hours-info-faq"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Stone Zoo — in-park stroller rental",
+      "website": "https://www.zoonewengland.org/stone-zoo/hours-info-faq",
+      "locationNote": "Admissions booths at Stone Zoo, 149 Pond Street, Stoneham",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers"
+        },
+        {
+          "label": "Price",
+          "value": "Single stroller $5; double stroller $7 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Availability",
+          "value": "Limited number, first-come, first-served. Guests are asked to present a current photo ID."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stone Zoo — in-park stroller rental official page",
+          "url": "https://www.zoonewengland.org/stone-zoo/hours-info-faq"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Museum of Science — on-site stroller loan",
+      "website": "https://www.mos.org/visit/faq",
+      "locationNote": "Information Desk at the Museum of Science, Boston",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers available for use at the museum"
+        },
+        {
+          "label": "Availability",
+          "value": "First-come, first-served; see the Information Desk for assistance. The FAQ does not state a fee."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Museum of Science — on-site stroller loan official page",
+          "url": "https://www.mos.org/visit/faq"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ],
+  "tips": [
+    "Traveling Baby Company and Baby's Away list delivery at Logan International Airport. Babies Getaway's FAQ says it does not currently deliver to airports.",
+    "For airport pickup, give the rental company your flight details and confirm the meeting place.",
+    "Zoo and museum strollers are for use during your visit; availability at the zoos and the Museum of Science is first-come, first-served.",
+    "Compare delivery fees as well as item prices, and ask your hotel whether its front desk can receive delivered gear."
+  ],
+  "faqs": [
+    {
+      "q": "Can I get rented baby gear delivered to Logan Airport?",
+      "a": "Traveling Baby Company says it can meet customers at Logan International Airport, and Baby's Away lists Logan Airport among its delivery locations. Babies Getaway's FAQ says airport delivery is not available at this time."
+    },
+    {
+      "q": "How much are stroller rentals at Franklin Park Zoo and Stone Zoo?",
+      "a": "Both zoos list single strollers at $5 and double strollers at $7, as listed on 2026-12-28. Strollers are limited and first-come, first-served, and a current photo ID is requested."
+    }
+  ]
+}
