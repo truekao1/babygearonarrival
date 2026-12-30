@@ -1,0 +1,292 @@
+{
+  "city": "Tampa",
+  "state": "FL",
+  "stateName": "Florida",
+  "citySlug": "tampa",
+  "lastUpdated": "2026-12-29",
+  "metaDescription": "Baby gear rental in Tampa, FL: companies that deliver cribs, strollers and car seats, airport pickups at Tampa International, and on-site stroller rentals at Tampa attractions.",
+  "intro": "Families visiting Tampa can rent cribs, strollers, car seats and other baby gear for delivery, or collect gear at Tampa International Airport. Below are six rental services serving Tampa and nearby communities, followed by on-site stroller rentals at ZooTampa at Lowry Park, Busch Gardens Tampa Bay and The Florida Aquarium. Checked on December 29, 2026.",
+  "listings": [
+    {
+      "name": "Traveling Baby Company — Tampa",
+      "website": "https://www.travelingbaby.com/cities/tampa-florida",
+      "locationNote": "Delivery in Tampa and nearby Florida neighborhoods; self-pickup by reservation at 218 Ball Park Ave., Seffner, FL 33584",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, Pack ’n Plays, car seats, strollers, high chairs, toys and more"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Tampa and surrounding neighborhoods in Florida; enter an address at checkout to confirm availability and fees"
+        },
+        {
+          "label": "Delivery",
+          "value": "The page lists \"Delivery min $45\" and an average of $35 round trip. Final pricing is shown at checkout based on address and time window (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Airports",
+          "value": "Can meet customers at Tampa International; add flight details at checkout"
+        },
+        {
+          "label": "Setup",
+          "value": "The company delivers, sets up the equipment and picks it up after the rental"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Traveling Baby Company — Tampa official page",
+          "url": "https://www.travelingbaby.com/cities/tampa-florida"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Baby's Away — Tampa/St. Pete",
+      "website": "https://babysaway.com/locations/tampa-st-pete-fl/",
+      "locationNote": "Delivery in Tampa, Clearwater, St. Pete and surrounding beaches",
+      "phone": "(800) 252-0254 (toll free)",
+      "hours": "Daily delivery hours: 9:00 AM–2:00 PM. Closed Christmas Day, New Year's Day, Easter, Memorial Day, Labor Day, July 4 and Thanksgiving.",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, high chairs, strollers, car seats and other baby and beach gear"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Tampa, Clearwater, St. Pete and surrounding beaches"
+        },
+        {
+          "label": "Price",
+          "value": "The local operator confirms availability and a total price including equipment rates, delivery and sales tax. The location page leaves its minimum amount blank."
+        },
+        {
+          "label": "Airports",
+          "value": "Staff meet customers on arrival and departure at Tampa International Airport and St. Pete–Clearwater International Airport. Airport delivery is available daily 9:30 AM–3:00 PM."
+        },
+        {
+          "label": "Booking",
+          "value": "Asks for 24 hours’ notice for deliveries; call for shorter notice"
+        },
+        {
+          "label": "Cancellation",
+          "value": "Cancellations within 48 hours of delivery are subject to a $25 cancellation fee (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Baby's Away — Tampa/St. Pete official page",
+          "url": "https://babysaway.com/locations/tampa-st-pete-fl/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Our Little Suitcase — Tampa",
+      "website": "https://ourlittlesuitcase.com/",
+      "locationNote": "Pickup and return at Tampa International Airport; the company meets customers inside the main terminal",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Convertible and infant car seats, strollers, cribs, Pack-n-Plays, high chairs and beach rentals"
+        },
+        {
+          "label": "Price",
+          "value": "Starting rental prices: Graco 4Ever DLX SnugLock $48.00; City Mini GT Double $54.00; full-size crib $54.00; Pack-n-Play $42.00; dining booster $15.00 (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Delivery",
+          "value": "Limited delivery is available for select orders; airport pickup and airport returns are offered"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Our Little Suitcase — Tampa official page",
+          "url": "https://ourlittlesuitcase.com/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Cloud of Goods — Tampa",
+      "website": "https://www.cloudofgoods.com/tampa-fl/stroller-rentals",
+      "locationNote": "Delivers to hotels, resorts, vacation homes and attractions in Tampa",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Standard, double and jogging strollers, and stroller bundles"
+        },
+        {
+          "label": "Price",
+          "value": "Examples for a 3-day rental: double stroller $21.67/day; double jogger stroller $28.33/day; standard baby stroller $20.00/day; jogging stroller $26.67/day. Pricing depends on duration and delivery location; platform fee not included (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Delivery area",
+          "value": "Tampa, including attractions such as Busch Gardens, The Florida Aquarium and ZooTampa at Lowry Park"
+        },
+        {
+          "label": "Delivery",
+          "value": "Any applicable delivery fees are displayed during checkout."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cloud of Goods — Tampa official page",
+          "url": "https://www.cloudofgoods.com/tampa-fl/stroller-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Babies Getaway — Tampa",
+      "website": "https://www.babiesgetaway.com/tampa",
+      "locationNote": "Delivery and pickup for homes, hotels and vacation rentals; no customer pickup",
+      "phone": "844-795-1539",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs and sleep equipment, car seats, single and double strollers, and high chairs"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Tampa, Florida; enter a full delivery address and dates to check pricing and availability"
+        },
+        {
+          "label": "Delivery",
+          "value": "Cart and checkout itemize delivery and pickup, cleaning, any same-day or holiday surcharges, discounts and estimated tax. The FAQ says airport delivery is not available at this time."
+        },
+        {
+          "label": "Booking",
+          "value": "Rentals are charged by calendar day, including delivery and pickup dates."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Babies Getaway — Tampa official page",
+          "url": "https://www.babiesgetaway.com/tampa"
+        },
+        {
+          "label": "Babies Getaway rental FAQs",
+          "url": "https://www.babiesgetaway.com/faqs"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Babonbo — Tampa",
+      "website": "https://www.babonbo.com/en/places/united-states/florida/tampa",
+      "locationNote": "Marketplace connecting renters with local providers that deliver to Tampa hotels and vacation rentals",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers, car seats, cribs, toys and more; the Tampa page showed 61 baby gear items when checked on 2026-12-29"
+        },
+        {
+          "label": "Delivery",
+          "value": "Delivery to hotels and vacation rentals in Tampa, or free self-pickup (as listed on 2026-12-29). No delivery fee amount is stated on the city page."
+        },
+        {
+          "label": "Airports",
+          "value": "Airport pickup listed for Tampa International Airport and Saint Petersburg Clearwater International Airport"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Babonbo — Tampa official page",
+          "url": "https://www.babonbo.com/en/places/united-states/florida/tampa"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "ZooTampa at Lowry Park — in-park stroller rental",
+      "website": "https://zootampa.org/visit/accessibility/",
+      "locationNote": "On-site rentals; ask upon entering the zoo or visit the Nature’s Kingdom Gift Shop at the front of the park",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers for use at the zoo"
+        },
+        {
+          "label": "Price",
+          "value": "Stroller $16 for non-members or $15 for members, including tax; fees are subject to change (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Deposit",
+          "value": "Refundable $25 credit card hold required (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ZooTampa at Lowry Park — in-park stroller rental official page",
+          "url": "https://zootampa.org/visit/accessibility/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Busch Gardens Tampa Bay — in-park stroller rental",
+      "website": "https://buschgardens.com/tampa/upgrades/more-add-ons/",
+      "locationNote": "On-site stroller rental at Busch Gardens Tampa Bay; reservations available online",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers for use during a park visit"
+        },
+        {
+          "label": "Price",
+          "value": "Stroller rental $37.00 each (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Busch Gardens Tampa Bay — in-park stroller rental official page",
+          "url": "https://buschgardens.com/tampa/upgrades/more-add-ons/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The Florida Aquarium — on-site stroller rental",
+      "website": "https://www.flaquarium.org/visit/visitor-information/accessibility/",
+      "locationNote": "On-site rentals through Guest Services upon arrival",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double strollers"
+        },
+        {
+          "label": "Price",
+          "value": "Single strollers $6.00; double strollers $8.00 (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Availability",
+          "value": "Available daily in limited quantities, first-come, first-served"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Florida Aquarium — on-site stroller rental official page",
+          "url": "https://www.flaquarium.org/visit/visitor-information/accessibility/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "tips": [
+    "Traveling Baby Company, Baby's Away and Our Little Suitcase list service at Tampa International Airport. Baby's Away limits its airport delivery to 9:30 AM–3:00 PM daily.",
+    "Babies Getaway's FAQ says airport delivery is not available at this time.",
+    "If gear is being delivered to a hotel, confirm that the front desk can accept the delivery.",
+    "Strollers at the zoo and other attractions listed here are on-site rentals for your visit."
+  ],
+  "faqs": [
+    {
+      "q": "Can I get rented baby gear at Tampa International Airport?",
+      "a": "Yes. Traveling Baby Company and Baby's Away list airport delivery at Tampa International, and Our Little Suitcase meets customers inside the airport's main terminal. Baby's Away also serves St. Pete–Clearwater International Airport."
+    },
+    {
+      "q": "Where can I rent a stroller at a Tampa attraction?",
+      "a": "ZooTampa at Lowry Park, Busch Gardens Tampa Bay and The Florida Aquarium list on-site stroller rentals. The Florida Aquarium lists single strollers at $6.00 and double strollers at $8.00, as listed on 2026-12-29."
+    }
+  ]
+}
