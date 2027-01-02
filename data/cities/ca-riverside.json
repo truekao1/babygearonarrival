@@ -1,0 +1,284 @@
+{
+  "city": "Riverside",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "riverside",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Baby gear rental in Riverside and the Inland Empire, CA: delivered cribs, strollers and car seats in Riverside, San Bernardino and Palm Springs, plus stroller rentals at The Living Desert.",
+  "intro": "This page lists baby gear rentals across the Riverside–San Bernardino–Ontario metro area, including Palm Springs and the rest of the Coachella Valley. Most companies deliver to hotels, vacation rentals or homes; The Living Desert rents strollers for use at the zoo. Delivery areas, fees and minimums are shown as each operator listed them on January 1, 2027.",
+  "listings": [
+    {
+      "name": "Traveling Baby Company — San Bernardino–Riverside",
+      "website": "https://www.travelingbaby.com/san-bernardino-riverside-california",
+      "locationNote": "Delivers baby gear in the San Bernardino–Riverside area to hotels, Airbnbs, homes and airports",
+      "phone": null,
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers and wagons, cribs and sleep gear, car seats, high chairs and feeding items, and other baby gear"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Inland Empire, including the San Bernardino–Riverside area; Ontario International Airport meetings at the car rental agency or cell phone lot. Full-size cribs are excluded from airport orders."
+        },
+        {
+          "label": "Delivery and minimum",
+          "value": "Main Inland Empire page: average delivery $50 round trip; average minimum order $65; Ontario Airport $45 (as listed on 2027-01-01). A separate Traveling Baby page for the same area lists average delivery of about $40 and an average minimum order of about $50; confirm the final fees when booking (as listed on 2027-01-01)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Traveling Baby Company San Bernardino–Riverside page",
+          "url": "https://www.travelingbaby.com/san-bernardino-riverside-california"
+        },
+        {
+          "label": "Traveling Baby Company San Bernardino–Riverside FAQ page",
+          "url": "https://www.travelingbaby.com/san-bernardino-riverside-california-baby-equipment-rental-gear-cribs-strollers-sar-seats"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Pixie Dust Baby Gear Rentals",
+      "website": "https://pixiedustgear.com/",
+      "locationNote": "Based in Anaheim; delivers to hotels, Airbnbs and airports, including the Inland Empire",
+      "hours": "Phone available Monday–Friday, 6:00 AM–8:00 PM for quotes and general inquiries",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Strollers, cribs and sleep gear, feeding items and car seats, by the day, week or month"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Delivers to the Inland Empire, as well as the Disneyland area and Orange County beaches and airports"
+        },
+        {
+          "label": "Delivery",
+          "value": "$40 to the Inland Empire (as listed on 2027-01-01)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pixie Dust Baby Gear Rentals home page",
+          "url": "https://pixiedustgear.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Cloud of Goods — Riverside",
+      "website": "https://www.cloudofgoods.com/riverside-ca/stroller-rentals",
+      "locationNote": "Marketplace delivering stroller rentals through local partners to Riverside hotels, residences and attractions",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Standard baby strollers, double strollers, jogging strollers and double jogger strollers"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Riverside"
+        },
+        {
+          "label": "Price",
+          "value": "One-day rental: Standard Baby Stroller $60, Double Stroller $65, Jogging Stroller $55, Double Jogger Stroller $75 (as listed on 2027-01-01)."
+        },
+        {
+          "label": "Fees",
+          "value": "Checkout total may include the rental charge plus delivery-related fees, platform fees, taxes and other booking-specific charges."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cloud of Goods Riverside stroller rentals",
+          "url": "https://www.cloudofgoods.com/riverside-ca/stroller-rentals"
+        },
+        {
+          "label": "Cloud of Goods FAQ",
+          "url": "https://www.cloudofgoods.com/faq"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Babies Getaway — Inland Empire",
+      "website": "https://www.babiesgetaway.com/inland-empire",
+      "locationNote": "Delivers and picks up baby gear in the Inland Empire, including hotels, vacation rentals and family homes",
+      "phone": "844-795-1539",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs and sleep equipment, single and double strollers, and high chairs"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Inland Empire, California; enter the full delivery address and dates to check availability. Airport delivery is not currently available."
+        },
+        {
+          "label": "Fees",
+          "value": "Cart and checkout show delivery and pickup, cleaning, any same-day or holiday surcharges, discounts and estimated tax. Rentals are charged by calendar day, including delivery and pickup dates."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Babies Getaway Inland Empire page",
+          "url": "https://www.babiesgetaway.com/inland-empire"
+        },
+        {
+          "label": "Babies Getaway FAQ",
+          "url": "https://www.babiesgetaway.com/faqs"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Desert Baby Rentals",
+      "website": "https://www.desertbabyrentals.com/",
+      "locationNote": "Delivers baby gear to your door in Palm Springs",
+      "phone": "(760) 861-6410",
+      "hours": "Delivery seven days a week, 8:00 AM–7:00 PM",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs and sleep gear, strollers and car seats"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Palm Springs and surrounding areas"
+        },
+        {
+          "label": "Delivery",
+          "value": "Typically about $45, a one-time fee covering delivery and pickup (as listed on 2027-01-01)."
+        },
+        {
+          "label": "Price",
+          "value": "Britax Infant Car Seat $96 per week; Bob Duallie Jogger $120 per week (as listed on 2027-01-01)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Desert Baby Rentals home page",
+          "url": "https://www.desertbabyrentals.com/"
+        },
+        {
+          "label": "Desert Baby Rentals FAQ",
+          "url": "https://www.desertbabyrentals.com/f-a-q"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Baby's Away Palm Springs",
+      "website": "https://babysaway.com/locations/palm-springs-ca/",
+      "locationNote": "Local Baby's Away operator delivering baby gear in and around Palm Springs",
+      "phone": "(760) 784-0991",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, high chairs, strollers, car seats and toys"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Palm Springs, Palm Desert, Rancho Mirage and surrounding area"
+        },
+        {
+          "label": "Minimum and fees",
+          "value": "Minimum amount $40 (as listed on 2027-01-01). The local operator confirms availability and a total price including equipment rates, delivery and sales tax."
+        },
+        {
+          "label": "Booking",
+          "value": "Prefers 24-hour notice for deliveries; call for shorter notice."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Baby's Away Palm Springs page",
+          "url": "https://babysaway.com/locations/palm-springs-ca/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "JadaBug's Rentals",
+      "website": "https://jadabugs.com/pages/rental-faqs-and-important-rental-information",
+      "address": {
+        "street": "78377 Hwy 111",
+        "locality": "La Quinta",
+        "region": "CA",
+        "postalCode": "92253"
+      },
+      "phone": "(760) 347-7406",
+      "hours": "Store pickup Monday–Friday 9:00 AM–6:00 PM; Saturday–Sunday 9:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Cribs, portable cribs and bassinets, strollers, car seats, feeding items and toys"
+        },
+        {
+          "label": "Delivery area",
+          "value": "Palm Springs, Palm Desert, Rancho Mirage, Indio, Cathedral City, Indian Wells, La Quinta, Thermal, Bermuda Dunes and the entire Coachella Valley"
+        },
+        {
+          "label": "Delivery",
+          "value": "$35 one-time fee covering delivery and pickup; store pickup is also available (as listed on 2027-01-01)."
+        },
+        {
+          "label": "Minimum and deposit",
+          "value": "Minimum 3-day rental; at least 24 hours' notice required. All orders include a refundable $50 deposit (as listed on 2027-01-01)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "JadaBug's rental FAQ",
+          "url": "https://jadabugs.com/pages/rental-faqs-and-important-rental-information"
+        },
+        {
+          "label": "JadaBug's home page",
+          "url": "https://jadabugs.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The Living Desert Zoo and Gardens — in-park stroller rental",
+      "website": "https://www.livingdesert.org/plan-your-visit/",
+      "locationNote": "At the zoo entrance in Palm Desert; first come, first served",
+      "phone": "(760) 346-5694",
+      "facts": [
+        {
+          "label": "Rents",
+          "value": "Single and double child strollers, plus wheelchairs and electric scooters"
+        },
+        {
+          "label": "Where",
+          "value": "At the entrance of The Living Desert, 47900 Portola Ave, Palm Desert"
+        },
+        {
+          "label": "Price",
+          "value": "Single stroller $8.00 per day; double stroller $10.00 per day, plus tax. Availability and prices may vary (as listed on 2027-01-01)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Living Desert plan your visit page",
+          "url": "https://www.livingdesert.org/plan-your-visit/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "Several of the delivery companies listed here serve only Palm Springs and the Coachella Valley. Check each listing's delivery area before booking for Riverside or San Bernardino.",
+    "Traveling Baby Company lists meetings at Ontario International Airport. Babies Getaway's FAQ says airport delivery is not currently available.",
+    "JadaBug's Rentals requires at least 24 hours' notice and a minimum three-day rental."
+  ],
+  "faqs": [
+    {
+      "q": "Which companies deliver baby gear in the Inland Empire?",
+      "a": "Traveling Baby Company, Pixie Dust Baby Gear Rentals, Cloud of Goods and Babies Getaway list delivery in Riverside or the Inland Empire."
+    },
+    {
+      "q": "Can I pick up rented baby gear myself in the Coachella Valley?",
+      "a": "JadaBug's Rentals offers store pickup at 78377 Hwy 111 in La Quinta, with at least 24 hours' notice."
+    }
+  ]
+}
